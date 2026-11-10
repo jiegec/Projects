@@ -44,15 +44,15 @@ date: 1970-01-01
 
 ### 参加比赛的项目
 
-| 时间    | 比赛         | 项目                                                                                                                                                                                                                                                                                                         |
-|---------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2018.09 | THUCTF2018   | [ctf-writeups](#ctf-writeups)                                                                                                                                                                                                                                                                                |
+| 时间    | 比赛         | 项目                                                                                                                                                                                                                                                                                                          |
+|---------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 2018.09 | THUCTF2018   | [ctf-writeups](#ctf-writeups)                                                                                                                                                                                                                                                                                 |
 | 2019.07 | 龙芯杯       | [GuGuMIPS](#gugumips)，[GuGuMIPSSoC](#gugumipssoc)，[linux-gugumips](#linux-gugumips)，[u-boot-gugumips](#u-boot-gugumips)，[ucore-gugumips](#ucore-gugumips)，[usbh](#usbh)，[nontrivial-mips](#nontrivial-mips)，[linux-nontrivial-mips](#linux-nontrivial-mips)，[u-boot-nontrivial-mips](#u-boot-nontrivial-mips) |
-| 2020.08 | 华为杯       | [trivialcompiler](#trivialcompiler)                                                                                                                                                                                                                                                                          |
-| 2020.06 | ISC20 SCC    | [Elmerfem](#elmerfem)                                                                                                                                                                                                                                                                                        |
-| 2020.11 | SC20 VSCC    | [MemXCT](#memxct)，[miniVite](#minivite)                                                                                                                                                                                                                                                                      |
-| 2021.05 | ASC20-21 SCC | [PRESTO](#presto)，[HPL](#hpl)                                                                                                                                                                                                                                                                                |
-| 2021.07 | ISC21 SCC    | [Coding Challenge](#codingchallenge)，[HPL](#hpl)                                                                                                                                                                                                                                                             |
+| 2020.08 | 华为杯       | [trivialcompiler](#trivialcompiler)                                                                                                                                                                                                                                                                           |
+| 2020.06 | ISC20 SCC    | [Elmerfem](#elmerfem)                                                                                                                                                                                                                                                                                         |
+| 2020.11 | SC20 VSCC    | [MemXCT](#memxct)，[miniVite](#minivite)                                                                                                                                                                                                                                                                       |
+| 2021.05 | ASC20-21 SCC | [PRESTO](#presto)，[HPL](#hpl)                                                                                                                                                                                                                                                                                 |
+| 2021.07 | ISC21 SCC    | [Coding Challenge](#codingchallenge)，[HPL](#hpl)                                                                                                                                                                                                                                                              |
 
 ### 个人参与或编写的项目
 
@@ -82,9 +82,9 @@ date: 1970-01-01
 | 2020.11 | machine-tester 集群机器测试工具                                           | [machine-tester](#machine-tester)                                               |
 | 2020.12 | HT42B534 USB to UART 开源 PCB 设计                                        | [HT42B534USB2UART](#ht42b534usb2uart)                                           |
 | 2020.12 | jieplag 代码查重软件                                                      | [jieplag](#jieplag)                                                             |
-| 2021.01 | EspinalLib 使用 SpinalHDL 实现的 HDL 模块                                 | [EspinalLib](#espinallib)                                                      |
+| 2021.01 | EspinalLib 使用 SpinalHDL 实现的 HDL 模块                                 | [EspinalLib](#espinallib)                                                       |
 | 2021.02 | daccountd 分布式强一致 LDAP 服务器                                        | [daccountd](#daccountd)                                                         |
-| 2021.02 | minipxe 用于 PXE 的迷你 DHCP+TFTP 服务器                                  | [minipxe](#minipxe)                                                              |
+| 2021.02 | minipxe 用于 PXE 的迷你 DHCP+TFTP 服务器                                  | [minipxe](#minipxe)                                                             |
 | 2021.02 | wechat-dump 从 iOS 备份中导出微信聊天记录                                 | [wechat-dump](#wechat-dump)                                                     |
 | 2021.03 | WM8731PMOD 音频 PMOD 扩展板                                               | [WM8731PMOD](#wm8731pmod)                                                       |
 | 2021.03 | YXPortal 实验用户管理系统                                                 | [YXPortal](#yxportal)                                                           |
@@ -125,8 +125,25 @@ date: 1970-01-01
 | 2025.06 | Termony 鸿蒙电脑上的 Termux                                               | [Termony](#termony)                                                             |
 | 2025.06 | ohos-updatebin-unpacker 对 OpenHarmonyOS 的 update.bin 进行解包           | [ohos-updatebin-unpacker](#ohos-updatebin-unpacker)                             |
 | 2025.09 | simple-frame-rs 解析 SFrame(Simple Frame) 格式的 Rust 库                  | [simple-frame-rs](#simple-frame-rs)                                             |
-| 2025.12 | devdocs-mcp-server 查询 DevDocs 上各种文档的 MCP 服务器                              | [devdocs-mcp-server](#devdocs-mcp-server)                                                   |
+| 2025.10 | bvsolver 求解 GF(2) 上的 bit vector 方程                                  | [bvsolver](#bvsolver)                                                           |
+| 2025.12 | devdocs-mcp-server 查询 DevDocs 上各种文档的 MCP 服务器                   | [devdocs-mcp-server](#devdocs-mcp-server)                                       |
 | 2025.12 | waveform-mcp 读取和查询波形文件的 MCP 服务器                              | [waveform-mcp](#waveform-mcp)                                                   |
+| 2025.12 | llm-api-router 简单的 LLM API 路由服务                                    | [llm-api-router](#llm-api-router)                                               |
+| 2025.12 | feishu-chat-agent 通过飞书与 Qwen Code 对话                               | [feishu-chat-agent](#feishu-chat-agent)                                         |
+| 2026.01 | probabilistic-filter Rust 概率过滤器库                                    | [probabilistic-filter](#probabilistic-filter)                                   |
+| 2026.01 | coding-plan-usage 查询各家 Coding Plan 用量                               | [coding-plan-usage](#coding-plan-usage)                                         |
+| 2026.03 | dram-bench 测试 DRAM 模拟器的带宽                                         | [dram-bench](#dram-bench)                                                       |
+| 2026.03 | jiegeclaw 个人 AI 助手                                                    | [jiegeclaw](#jiegeclaw)                                                         |
+| 2026.04 | jiegec-skill 模仿 jiegec 风格的 LLM Skill                                 | [jiegec-skill](#jiegec-skill)                                                   |
+| 2026.05 | zensical-wavedrom-plugin 渲染 WaveDrom 时序图                             | [zensical-wavedrom-plugin](#zensical-wavedrom-plugin)                           |
+| 2026.05 | LoongBleed 龙芯 LA464/LA664 的硬件漏洞                                    | [LoongBleed](#loongbleed)                                                       |
+| 2026.05 | spec2026 构建和运行 SPEC CPU 2026                                         | [spec2026](#spec2026)                                                           |
+| 2026.09 | ugreen-95348-patcher 修复 UGREEN 采集卡偏色问题                           | [ugreen-95348-patcher](#ugreen-95348-patcher)                                   |
+| 2026.09 | video-subtitles-agent 视频字幕生成 Agent                                  | [video-subtitles-agent](#video-subtitles-agent)                                 |
+| 2026.10 | livedeck 交互式 Web 幻灯片                                                | [livedeck](#livedeck)                                                           |
+| 2026.10 | pi-files-api 让 pi 通过 Files API 传图                                    | [pi-files-api](#pi-files-api)                                                   |
+| 2026.10 | opencode-files-api 让 OpenCode 通过 Files API 传图                        | [opencode-files-api](#opencode-files-api)                                       |
+| 2026.11 | web-tools 部署纯前端的在线小工具                                          | [web-tools](#web-tools)                                                         |
 
 ## 计算机系课程及相关作业
 
@@ -1052,11 +1069,79 @@ TODO
 
 TODO
 
+### bvsolver
+
+TODO
+
 ### devdocs-mcp-server
 
 TODO
 
 ### waveform-mcp
+
+TODO
+
+### llm-api-router
+
+TODO
+
+### feishu-chat-agent
+
+TODO
+
+### probabilistic-filter
+
+TODO
+
+### coding-plan-usage
+
+TODO
+
+### dram-bench
+
+TODO
+
+### jiegeclaw
+
+TODO
+
+### jiegec-skill
+
+TODO
+
+### zensical-wavedrom-plugin
+
+TODO
+
+### LoongBleed
+
+TODO
+
+### spec2026
+
+TODO
+
+### ugreen-95348-patcher
+
+TODO
+
+### video-subtitles-agent
+
+TODO
+
+### livedeck
+
+TODO
+
+### pi-files-api
+
+TODO
+
+### opencode-files-api
+
+TODO
+
+### web-tools
 
 TODO
 
